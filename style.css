@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  body {
+    background: #0f172a;
+    color: #fff;
+  }
+  
+  .container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+  }
+  
+  /* Header */
+  header {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  header h1 {
+    font-size: 2.5rem;
+    color: #38bdf8;
+  }
+  
+  header p {
+    color: #94a3b8;
+  }
+  
+  /* Task Input */
+  .task-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+  }
+  
+  .task-input input,
+  .task-input select {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    flex: 1;
+  }
+  
+  .task-input button {
+    padding: 10px 15px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #000;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .task-input button:hover {
+    background: #0ea5e9;
+  }
+  
+  /* Dashboard */
+  .dashboard {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+  }
+  
+  .card {
+    flex: 1;
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+  }
+  
+  .card h3 {
+    color: #94a3b8;
+  }
+  
+  .card p {
+    font-size: 1.5rem;
+    margin-top: 10px;
+    color: #38bdf8;
+  }
+  
+  /* Task List */
+  .task-list h2 {
+    margin-bottom: 15px;
+  }
+  
+  .task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .task-info h4 {
+    margin-bottom: 5px;
+  }
+  
+  .task-info p {
+    font-size: 0.85rem;
+    color: #94a3b8;
+  }
+  
+  .task-actions button {
+    border: none;
+    padding: 8px 10px;
+    margin-left: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .complete {
+    background: #22c55e;
+  }
+  
+  .delete {
+    background: #ef4444;
+  }

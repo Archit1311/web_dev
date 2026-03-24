@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Header -->
+    <header>
+      <h1>📚 Smart Study Planner</h1>
+      <p>Plan smarter, study better</p>
+    </header>
+
+    <!-- Add Task Section -->
+    <section class="task-input">
+      <input type="text" placeholder="Subject / Task">
+      <input type="date">
+      <select>
+        <option>Difficulty</option>
+        <option>Easy</option>
+        <option>Medium</option>
+        <option>Hard</option>
+      </select>
+      <button>Add Task</button>
+    </section>
+
+    <!-- Dashboard -->
+    <section class="dashboard">
+      <div class="card">
+        <h3>Total Tasks</h3>
+        <p>0</p>
+      </div>
+      <div class="card">
+        <h3>Completed</h3>
+        <p>0</p>
+      </div>
+      <div class="card">
+        <h3>Pending</h3>
+        <p>0</p>
+      </div>
+    </section>
+
+    <!-- Task List -->
+    <section class="task-list">
+      <h2>Your Tasks</h2>
+
+      <div class="task">
+        <div class="task-info">
+          <h4>Math Revision</h4>
+          <p>Deadline: 2026-03-25 | Difficulty: Hard</p>
+        </div>
+        <div class="task-actions">
+          <button class="complete">✔</button>
+          <button class="delete">✖</button>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+</body>
+</html>
